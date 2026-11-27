@@ -1,4 +1,4 @@
-# From author: This is an AI-generated boilerplate for RAIntegration tool crosswalk to Linux-ready Qt container. It is relatively close to the current main RAI tool, but it needs to be verified and tested by a human. Depending on maintenance needs, I can maintain, but I have no need for this tool yet mnyself.
+# From author: This is an AI-generated boilerplate for RAIntegration tool crosswalk to Linux-ready Qt container. It is relatively close to the current main RAI tool, but it needs to be verified and tested by a human. Depending on maintenance needs, I can maintain, but I have no need for this tool yet myself. Furthermore, I have purposely not publicized this as complete work or shared this with the intention of use. It is simply a boilerplate.
 
 # RAIntegration
 
