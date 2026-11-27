@@ -15,6 +15,8 @@ overlay/
 obj/
 bin/
 TestResults/
+/build/
+/build-*/
 
 ###########
 # Windows #
